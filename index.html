@@ -1,0 +1,192 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San Antonio National High School | Sto. Tomas</title>
+
+  <style>
+    /* ---------- GLOBAL STYLES ---------- */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #0b1c2d; /* dark blue texture base */
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 10px;
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    /* ---------- SECTION 1: HEADER ---------- */
+    .hero {
+      height: 100vh;
+      background-image: url('san-antonio.jpg')
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.55); /* dark overlay */
+    }
+
+    .hero-text {
+      position: relative;
+      text-align: center;
+      color: #ffffff;
+      z-index: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #ffd700; /* yellow */
+      letter-spacing: 1px;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* ---------- SECTION 2: ABOUT K-12 ---------- */
+    .about {
+      background-color: #ffffff;
+      color: #0b1c2d;
+    }
+
+    .about h2 {
+      color: #0b3c78; /* blue */
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .about p {
+      max-width: 900px;
+      margin: auto;
+      font-size: 1.05rem;
+      text-align: justify;
+    }
+
+    /* ---------- SECTION 3: SENIOR HIGH STRANDS ---------- */
+    .tracks {
+      background: linear-gradient(135deg, #0b3c78, #000814);
+    }
+
+    .tracks h2 {
+      text-align: center;
+      color: #ffd700;
+      margin-bottom: 40px;
+    }
+
+    .track-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .track-card {
+      background-color: #ffffff;
+      color: #0b1c2d;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .track-card h3 {
+      color: #0b3c78;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #000814;
+      color: #ffffff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SECTION 1: HEADER -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to San Antonio National High School!</h1>
+      <p>
+        A center of excellence committed to quality education, character
+        formation, and lifelong learning.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 2: K–12 EDUCATIONAL PROGRAM -->
+  <section class="about">
+    <h2>K–12 Educational Program</h2>
+    <p>
+      San Antonio National High School prioritizes the well-being, discipline,
+      and positive behavior of every learner while providing quality education
+      grounded in academic excellence and strong values. The school is dedicated
+      to developing responsible, confident, and competent students who are
+      prepared for future challenges.
+      <br><br>
+      For Junior High School (Grades 7–10), the institution offers a well-rounded
+      curriculum that strengthens foundational knowledge, critical thinking,
+      creativity, and social skills. This stage prepares learners for Senior
+      High School by nurturing both academic competence and personal growth.
+    </p>
+  </section>
+
+  <!-- SECTION 3: SENIOR HIGH SCHOOL TRACKS -->
+  <section class="tracks">
+    <h2>Senior High School Strand Tracks</h2>
+
+    <div class="track-container">
+      <div class="track-card">
+        <h3>HUMSS</h3>
+        <p>
+          The Humanities and Social Sciences (HUMSS) strand is designed for
+          students who are interested in society, culture, communication,
+          politics, and education. It develops critical thinking, research, and
+          communication skills essential for college courses and leadership
+          roles.
+        </p>
+      </div>
+
+      <div class="track-card">
+        <h3>TVL – ICT (CSS)</h3>
+        <p>
+          The Technical-Vocational-Livelihood (TVL) track major in Information
+          and Communication Technology focuses on Computer System Servicing
+          (CSS). This strand equips students with practical skills in computer
+          hardware, software installation, troubleshooting, and networking,
+          preparing them for employment and industry certification.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 SanAntonioNationalHighschoolStoTomas.com | All Rights Reserved
+  </footer>
+
+</body>
+</html>
